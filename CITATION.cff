@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the exact commit and the authors credited in the particular proof or evidence package used."
+message: "If you use or write about this research, please credit the authors of the particular proof or evidence package and cite https://itsdavis.com/projects/all/erdos-99/. For a specific result, please link to the evidence and record the exact commit used."
 title: "Erdős Problem 99: open collaborative research"
 type: software
 version: 0.1.0-rc.4

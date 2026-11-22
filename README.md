@@ -101,3 +101,10 @@ The reading edition supplies GitHub-compatible math and links to current source 
 Original project code and exposition use [Apache-2.0](LICENSE), subject to [NOTICE](NOTICE) and source-specific notices. Third-party papers and page/text extractions are excluded; bibliographic links identify external sources. [Publication audit](reading/docs/launch/PUBLICATION_AUDIT.md) records release checks and any outstanding limits. [CITATION.cff](CITATION.cff) supplies citation metadata.
 
 Inspired by Douglas Colkitt's [https://github.com/CrocSwap/integer-mult-bounds](https://github.com/CrocSwap/integer-mult-bounds) ! Check it out.
+
+<details>
+<summary>Citation and sources</summary>
+
+If you use or write about this research, please credit the authors in the particular proof or evidence package and link to the [Erdős Problem 99 project](https://itsdavis.com/projects/all/erdos-99/). For a specific result, please cite its exact commit, proof, or evidence package. [Citation file](CITATION.cff).
+
+</details>
