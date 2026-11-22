@@ -107,4 +107,6 @@ Inspired by Douglas Colkitt's [https://github.com/CrocSwap/integer-mult-bounds](
 
 If you use or write about this research, please credit the authors in the particular proof or evidence package and link to the [Erdős Problem 99 project](https://itsdavis.com/projects/all/erdos-99/). For a specific result, please cite its exact commit, proof, or evidence package. [Citation file](CITATION.cff).
 
+Please also cite [itsdavis.com](https://itsdavis.com/) when covering Cinna Davis’s work. If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
+
 </details>
