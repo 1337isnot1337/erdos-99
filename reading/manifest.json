@@ -1,8 +1,8 @@
 {
   "schema": "erdos-99-reading-edition/v2",
   "mathematical_proof": false,
-  "source_documents": 2204,
-  "math_pairs_normalized": 72731,
+  "source_documents": 2205,
+  "math_pairs_normalized": 72813,
   "documents": [
     {
       "source": "docs/BIBLIOGRAPHY.md",
@@ -2565,6 +2565,13 @@
       "reading_path": "reading/docs/reports/README.md",
       "reading_sha256": "a6109af356900987a3baeeef125d8efa5f0dafc33927b16e5a75ecb5df5cb525",
       "math_pairs_normalized": 0
+    },
+    {
+      "source": "docs/reports/absolute_radial_steps.md",
+      "source_sha256": "679b992a4b78c6facdcea042db2ccc5ddd60e1a97c5b1df7e9ea66f1f0bdd8dc",
+      "reading_path": "reading/docs/reports/absolute_radial_steps.md",
+      "reading_sha256": "ea80e7d4a10bfc994896009f1cce620b50dd8fe84145cf193065ccfcc2c0cb15",
+      "math_pairs_normalized": 82
     },
     {
       "source": "docs/reports/activation_fixed_hull_flat_2026-08-30.md",
