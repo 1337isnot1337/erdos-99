@@ -39,10 +39,10 @@
     },
     {
       "path": "docs/state/artifact-index.jsonl",
-      "sha256": "d94838372b5105633349e522634bd2040cfd19364a1fc62e00c9fa14b8da6bc1",
+      "sha256": "8a5b371fab87bf56dadfb753dc14779d486be1f9345a75318ba088dcf585f651",
       "identity": "docs/state/artifact-index.jsonl",
       "generated_from": [],
-      "commit": "8bc3d8f10ecf7204078f8db66005dfc0551263c6"
+      "commit": "8a0973a4920cd4abb9d60fd2309e0438aea1da61"
     },
     {
       "path": "docs/theory/03-oler-shell.md",
