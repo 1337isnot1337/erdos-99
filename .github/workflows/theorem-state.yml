@@ -17,7 +17,7 @@ jobs:
   plan:
     name: Structural integrity and verification plan
     if: github.event.pull_request.draft == false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 6
     outputs:
       replay: ${{ steps.plan.outputs.replay }}
@@ -103,7 +103,7 @@ jobs:
     name: Optional isolated package replay
     needs: plan
     if: needs.plan.outputs.replay == 'true' && vars.E99_PUBLIC_PACKAGE_REPLAY == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
