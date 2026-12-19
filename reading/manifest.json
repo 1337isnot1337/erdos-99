@@ -1,8 +1,8 @@
 {
   "schema": "erdos-99-reading-edition/v2",
   "mathematical_proof": false,
-  "source_documents": 2207,
-  "math_pairs_normalized": 72497,
+  "source_documents": 2209,
+  "math_pairs_normalized": 72815,
   "documents": [
     {
       "source": "docs/BIBLIOGRAPHY.md",
@@ -2565,6 +2565,13 @@
       "reading_path": "reading/docs/reports/README.md",
       "reading_sha256": "a6109af356900987a3baeeef125d8efa5f0dafc33927b16e5a75ecb5df5cb525",
       "math_pairs_normalized": 0
+    },
+    {
+      "source": "docs/reports/absolute_radial_steps.md",
+      "source_sha256": "679b992a4b78c6facdcea042db2ccc5ddd60e1a97c5b1df7e9ea66f1f0bdd8dc",
+      "reading_path": "reading/docs/reports/absolute_radial_steps.md",
+      "reading_sha256": "ea80e7d4a10bfc994896009f1cce620b50dd8fe84145cf193065ccfcc2c0cb15",
+      "math_pairs_normalized": 82
     },
     {
       "source": "docs/reports/activation_fixed_hull_flat_2026-08-30.md",
@@ -11525,6 +11532,13 @@
       "reading_path": "reading/research/audit_target_c_section146_qk_corollary_endpoint_exclusion.md",
       "reading_sha256": "0eccf8c7876d3e2a630e8f288aa1654bbfc9ed60bd96b5bd4472db129a9e0726",
       "math_pairs_normalized": 31
+    },
+    {
+      "source": "research/boundary-lattice-capacity/README.md",
+      "source_sha256": "5bb339b4f863869464a7bfb365105b85a0e6a68c16d1c51f7d6a2f4a427913cf",
+      "reading_path": "reading/research/boundary-lattice-capacity/README.md",
+      "reading_sha256": "70450abce6bd15f429532de679a5d0779cfa7d5e4d1fc4f4922d1065b8605955",
+      "math_pairs_normalized": 236
     },
     {
       "source": "research/global_capacity_run_2026_10_12.md",
