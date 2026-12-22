@@ -1,7 +1,7 @@
 {
   "schema": "erdos-99-reading-edition/v2",
   "mathematical_proof": false,
-  "source_documents": 2209,
+  "source_documents": 2289,
   "math_pairs_normalized": 72815,
   "documents": [
     {
@@ -11482,6 +11482,566 @@
       "source_sha256": "6b6d68aec160f82c749497121bce26a1d0ea6e3e077f2833af32730f85300dbe",
       "reading_path": "reading/research/TARGET_C_POST123_NAMESPACE_2026-09-12.md",
       "reading_sha256": "161f4de695dd40ec639b202000573067597b740d870a32e8366d37a4b25b4dce",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ANGULAR.md",
+      "source_sha256": "bbeb1f7e12d93d283944de3d9be8e648aa8f5140e05ed36abc89e3e935581844",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ANGULAR.md",
+      "reading_sha256": "8437979d8763260b2c1767de90030b7d1d0ec9b92c74093826e7daaabcdf7370",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ARC.md",
+      "source_sha256": "c269ccf454fa420be3f8feaf0f0c6a3d15f08c2b75545f53002e66867f603a3f",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ARC.md",
+      "reading_sha256": "23cb14fa0394b10e92871aceb34b59c46d151352d312d1441155ccc3c718ecf8",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/BEAM.md",
+      "source_sha256": "b32d4fb662639e5e423d97137d5f28f75ecf683d4a8b8dfdc7eb947a10e2b1e8",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/BEAM.md",
+      "reading_sha256": "afd06654c53d642ee4f7dcfa6d735341bf3d27477c9cc3e71a8dc158df3bfd2b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/BOUND.md",
+      "source_sha256": "76789c6684fc25177d8a4becdebdf6b639ec8c4fbb3a6b7a00f30b0aa8661c6f",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/BOUND.md",
+      "reading_sha256": "bf28fa832d881a92cb0dcb6f6322699125edb6dbfcb4e23300447cac011cb589",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/BRAID.md",
+      "source_sha256": "925180067f55775387a792ec525587dfafeeb5738fbc09dcfe08a5ab0c63e003",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/BRAID.md",
+      "reading_sha256": "518de179d91a2df159cbd801f36db7a9a084b59e501e3be20191ed3ba47105aa",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CANOPY.md",
+      "source_sha256": "4463878d6563d5d2706b3e51470000f4428518fdbe10375b218d2ba080f84078",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CANOPY.md",
+      "reading_sha256": "f141fd4c36af2d8f4ff850645aff5b491aec837ba662a6546ce9256b2d241a4e",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CEILINGS.md",
+      "source_sha256": "b8c13633e187993489844482576c05356048f75ad0c3a00c820abe9f7394d15e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CEILINGS.md",
+      "reading_sha256": "97479657c1b7f486ca2c818b4cc9d61edab0e4d27a7c92fc1d0f5a8260c88074",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CHAINS.md",
+      "source_sha256": "68bf5b9efcf81c7aaab568e35df0482cac4f6245b4942b48f79954e01503e709",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CHAINS.md",
+      "reading_sha256": "c291b65e72d8396432e2891c20c69c3962d6a46d59d58eec2a60394aa7166bf1",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CHANNELS.md",
+      "source_sha256": "db081e87bbb5df46e3f3667ea587bdd00210d55f37080071bdaf1cd72b8032b1",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CHANNELS.md",
+      "reading_sha256": "d2c91963616152a398026635fca053b7bd7cda72f7ff94a7d6f37c7f8f548fd5",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CLIP.md",
+      "source_sha256": "3dbd99fc9dde834151442f2108b13841f4d247de717e4e30aa5c80013e7a9d0f",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CLIP.md",
+      "reading_sha256": "0808afb878e170a38b5023b659f12a0f48ab8644fb35ac6b09371f9eb83f533f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/COLUMNS.md",
+      "source_sha256": "05b8120c68d72ca2a4dafe2d2274d6b54f6a470ecdda7b533583de401c7b90af",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/COLUMNS.md",
+      "reading_sha256": "9f2e1cb3527fd754b6a854cbff593461b7f3d4f889bf01f511ec251689169d8b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CROSS.md",
+      "source_sha256": "376bfab6925f164d19c153ef9323b06de056bf814a7fc0dc3e12ecf1f3af785a",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CROSS.md",
+      "reading_sha256": "88d44c1c5c6c12f81e52346a8486f7ac6eeb322ff34bf3306b223d8f5cc1e521",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CURRENTS.md",
+      "source_sha256": "025e3405f68a71ec421b809754c4036b68f31a16b8d5335639d57f5c8badde67",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CURRENTS.md",
+      "reading_sha256": "ec6dc62f5b9ef28f843a60f5cd058cfb3783fb39e4a2711444bdd0bf570e2ab4",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CYCLE.md",
+      "source_sha256": "75295512fb2705e9e5f817e4e0f66292ae0742336f54b07fb22bbe4f85d60c84",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CYCLE.md",
+      "reading_sha256": "34674f88ffc9f83c6473a3871701cc3f296406c1daffcf041eb378e8487a9471",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/CYCLIC.md",
+      "source_sha256": "8f65b2ad2b0647e93d75211b623fc5fac04f62c2d043254dbf6d553ea25619bd",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/CYCLIC.md",
+      "reading_sha256": "efda8ccdc883b2bef27e64669e0e6e6e92efc2d177215402ea4ee120afd81ea9",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/DEFICITS.md",
+      "source_sha256": "606e65d70b3a24c70339cc19786bb861d525801a245cd3d700ddb92fbded2d63",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/DEFICITS.md",
+      "reading_sha256": "aeb2927c473ebfe92dfcca2454bcae32c302ec5e173777643c0e6ee771cf2bd3",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/DRIFT.md",
+      "source_sha256": "449a311dbc3cceb54f4b8b0b62e2b14eb3e1ad05f15f75c35d77a665d9127396",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/DRIFT.md",
+      "reading_sha256": "e1ad8136702c5fd4d65e22c2f9d2aae3aef3584d2532a7970908962e193ef11b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ERODE.md",
+      "source_sha256": "ea6073aa54780e1d9189f22ab94fd6c80497a3eb56ab59c0f6d612165b8f49ef",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ERODE.md",
+      "reading_sha256": "e5fa1a70b8eaa8a2f9464f8de8a8614bdd9f06a535b42aa14820be77f9395891",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/EXIT.md",
+      "source_sha256": "c0caf9eb3608196312afe1358f52dcd7242babcf6a01aaf55bbff107a905fe61",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/EXIT.md",
+      "reading_sha256": "0bcf358e3845f3c4c821190e94cb8a240f919f897d5e368310abc71f2b0eb355",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/FACES.md",
+      "source_sha256": "1be18ec9fb02a1acbc9ebdcc86a229a9680a7446a922a5096b089b9c8744ddf3",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/FACES.md",
+      "reading_sha256": "a7542f67b21cc446d62e590314400f2eb5dd88367a4aecd45d200a1ebd1d026f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/FAN.md",
+      "source_sha256": "d6a7697742df2e65d281f8ada2d982a21fd87b9725e4835d15b3cf8336f28346",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/FAN.md",
+      "reading_sha256": "e8efdbdc7a85005209ba8c7d2424721f3923c7332e0b82b7861758149df15a0d",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/FIELD.md",
+      "source_sha256": "7bd65b6b623b0b854062ebb8146aebd092f5a4fb7ebeafd2254e573781b0ce45",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/FIELD.md",
+      "reading_sha256": "318b6c734f287427a5b5c9760f8239b524c99bc262b8ce7cb476768f7119bbfb",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/FRONTS.md",
+      "source_sha256": "21bbaa997d1cd9af911bf637a868635e4c54df4838d506b87fdc9f7a8557dc07",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/FRONTS.md",
+      "reading_sha256": "e844159736dc4a8c233661149735e628bd3e7ef1d15345d32610e8635567628e",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/GAPS.md",
+      "source_sha256": "c227d46da479905005c64c8179f1ac4828f9c4a35a7ac606a0010ffcb70b58bd",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/GAPS.md",
+      "reading_sha256": "3f2bcb6c5dbf4b7c109537ea6f0252f552b957e6cd7a56b1c9e5eecf7e747aac",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/GRAINS.md",
+      "source_sha256": "738aeee3c32a445dc9b46d41357ec440579f233a897827552d0b2d29a0184bf7",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/GRAINS.md",
+      "reading_sha256": "3da5f23e747be3eb61cfaffb3322f10960f054d1644fada63dcad202b4b06336",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/GROWTH.md",
+      "source_sha256": "50c7bceccaa85707d6c471461b1fc913144abda896de89db57a41b13bf6608d8",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/GROWTH.md",
+      "reading_sha256": "9827b58b01ae1424cb2e9a7b43e5b8e5fb71aa1de410d1d98af6a85e83f3244b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/HINGE.md",
+      "source_sha256": "e854b4c58df6cb8f638d5a262042f73ac4bba14ad9add287ce50ebdebb552ac3",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/HINGE.md",
+      "reading_sha256": "795271215d8ef73c60153d2f14c189d7875501c117b3e583b840bc532ec4f471",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/INCREMENT.md",
+      "source_sha256": "6f4e65abe9162355c29ee7e517465db02520b3cabdc79b117302dbacbeee05f1",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/INCREMENT.md",
+      "reading_sha256": "bcd7faa1462047f91c9e5335a1bb5a1d8dcd1863cc863f6427d30840d9514127",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/INDEX.md",
+      "source_sha256": "fa87c48738afd0b8b79574433de1eb835dd8a6b9ada9ded979cfe325f208a829",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/INDEX.md",
+      "reading_sha256": "f2c63e29adeba54ca1d65ef729bf7591a853107cdc8083a6dd60d7fd46d005bb",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ISOLATED.md",
+      "source_sha256": "6835d7881687c4081e1b067c6ef136339b70ea88bc012fc2920d97c328f03aff",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ISOLATED.md",
+      "reading_sha256": "29af3d3dfa010b771571c3ccfe19ee11a128d4b07e30d713c41588998b6ff18a",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/LAYERS.md",
+      "source_sha256": "38e11b38f02a55c33a44df3ce4464bcb184076e8671350431c3cacd4cdaf4d89",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/LAYERS.md",
+      "reading_sha256": "f3c2af4e52614df012ecfa220734be8104dddf9d64cb4665535b7120d970c6db",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/LIFT.md",
+      "source_sha256": "5c546786be8b3910a3bb2d43d5ea8208c9fe7b5f010a6bcd563aa5bbe7a36f5b",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/LIFT.md",
+      "reading_sha256": "6b7384aed02ac180ea4e36e0163657aefff7ece196fe140d7ef89bbf5f1bbae7",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/LOCALCAP.md",
+      "source_sha256": "5683f759fd00a71229e48011358c7684272b534e303568b8c941d233d266a77d",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/LOCALCAP.md",
+      "reading_sha256": "aaa134b6b36a589e70cf53ad0de67cccd44af8aeac6bce4e0e9c0a20a7ec86e3",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/MOMENT.md",
+      "source_sha256": "202b361a26823c6df615120627c941ff1e45c19730a04f7386313375ffd15b1b",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/MOMENT.md",
+      "reading_sha256": "7da338c633fb46f096e01caf771193e1cbfe2fe0f45c0c90f3499996902107ea",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ODD.md",
+      "source_sha256": "b40508ea72902bf98b799ddd0e5b7e0167f6768eb2c64f190590fe78218acf09",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ODD.md",
+      "reading_sha256": "c92624e576669abd544450aeeaf39c46a62a18f321e9ec5333dc12aae552a4c0",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/OFFSET.md",
+      "source_sha256": "d2c5663342192046e0857da057221fc3a0aed387201622874eb21d73c5dc163e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/OFFSET.md",
+      "reading_sha256": "283fd76e00e4a78b390e721ea16b5d6dae2455283714561a8322ea2a13b6de18",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/OPPOSITE.md",
+      "source_sha256": "f086dc5479623f1d8fcdf87c0c4f6e43501ca423f61370e5471ede35691a9281",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/OPPOSITE.md",
+      "reading_sha256": "4008dae2b11b52ff1e33ea533315ee7b4ba88e81bb2ea2ba2e6768ed2acf5205",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PAIR.md",
+      "source_sha256": "164bd6b24825cd20a2118530f7425008982075e9a48d0a5808e98a8d5a804d21",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PAIR.md",
+      "reading_sha256": "5f5124ae6919762e43de2707ebe5d1d4cf7df4a6badc007c3a332b56efa27478",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PARALLEL.md",
+      "source_sha256": "807e166344b02f187eb318848a21aaae6d159f3e0578dfa7fa6dfbd214962bc7",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PARALLEL.md",
+      "reading_sha256": "8407ac866720ea2a8182fcadbed7cdfaff7c5f0d57b0f586c5536e01abf7e5e0",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PHASE.md",
+      "source_sha256": "c44a1e7addb6ec82562be3aedc8200ce2d7b47d627ee3791dd5a507dca4a910d",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PHASE.md",
+      "reading_sha256": "11704e9657fa98f46a4b9d33c747bbc3dfb3cef0321027be8633379531f8b281",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PHASESTRIP.md",
+      "source_sha256": "4f16fabbf2fabdea3ff2fca476f27bc99f21661eb6d76f95870c49872aa62070",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PHASESTRIP.md",
+      "reading_sha256": "edbdc9fa260396cae1db4e50572ce25911fc118493c21a00900583044e95b0a2",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/POLY.md",
+      "source_sha256": "6e2f5f131b58dccef2a784532b269dfac0f2b39a977acea8fb69619f22e993cf",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/POLY.md",
+      "reading_sha256": "331ff0f7dda6d3b6d17cf65146faae314f4842f9f6865539684e374f84037dec",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PRESSURE.md",
+      "source_sha256": "cc1b27a438a70b8177a87ee0f7166345909292917949fdcf0184389f46434413",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PRESSURE.md",
+      "reading_sha256": "5cb99627f62c65590047d22e49c4b0533ab7f34d43f69e68718690063bfac1e4",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PRICE.md",
+      "source_sha256": "6e30b5b6c38d66fa0dd23e196cdd0d71eff23eda3bb48ec7951cc2a0f9f2ab7e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PRICE.md",
+      "reading_sha256": "686ada34aeaea56a8953b60f2d8d609e34843f9b3f69b56370a8f89963cb05c9",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/PROOF.md",
+      "source_sha256": "e8433e68a351f4ba338ee3050dfa25c84556fcbcff236a47f41092de9cf35ea5",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/PROOF.md",
+      "reading_sha256": "bf3d3e53a8ff4ff75a48fc08210f80ccfd712a169d6eee0cd8722991cd458955",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/RAMPS.md",
+      "source_sha256": "8e6756f126efdd8bf38480610502f6b5ac9e1cd316d2c5f211c5700fe410cd51",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/RAMPS.md",
+      "reading_sha256": "26332b53d735305af5ae3625f2805f469fe58ab807322c6faf826b499beae99f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/RAYCUT.md",
+      "source_sha256": "089b759fb939cbd67c72796a06ee7d90c443474014d133db50d524f61527924b",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/RAYCUT.md",
+      "reading_sha256": "3e58f739070a3b8d5e0b6ca0d3a371e4bb78dec4a0baf56b339bf8dc620d08df",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/RAYS.md",
+      "source_sha256": "ff2e9541b696a0c713f6f0da5b77b409639bdc4abbecbe8a41e79aa1434f85be",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/RAYS.md",
+      "reading_sha256": "8b850034227eac3aef2ac791eb997b722eecee5c166dd7334c542af6475e2643",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/README.md",
+      "source_sha256": "7fc83c179b20fdbfe71ab9f2f8398387d8b93b2ee7d9f5e36c3f46a9950afdd2",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/README.md",
+      "reading_sha256": "b5bfb822d45e6bdc2b69314ccc8b94cd8e5aad295dd575f5652ee8cf5374bb97",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/REPLAY.md",
+      "source_sha256": "4f4cacb4c766ee46105c2a91a1be1f79956b3b230bac432e2347a42d94bf5e6e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/REPLAY.md",
+      "reading_sha256": "a3fb3966b384f918593fade860e91038c1fa457fb6cdcd8141436f1d90ad329d",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/RESET.md",
+      "source_sha256": "1960fd3024e8272cd52af49d8835a0f824a51db6952d8fa2e6b3050d21326bb9",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/RESET.md",
+      "reading_sha256": "7c81b0e3fc24eb87cdfd9c018c19c735fcd7ff9bc8411327ef21913d8de3a015",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/RESONANCE.md",
+      "source_sha256": "6af1bf82ca14d6d7bb55f3bac4ce300c89292113cd0960af60e7c45cdad56a76",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/RESONANCE.md",
+      "reading_sha256": "119415affae8ba877c28a9d1aedd124c2dc70dc271901a594119f42ebfca2386",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ROOF.md",
+      "source_sha256": "94366511077d84dbc0ed2964b9c7e25b25e67b91be512432d3fde76397d4aedc",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ROOF.md",
+      "reading_sha256": "ff7402fc4ef0ece6e2cd7679174f15513da238b59314bf4694eb2adaf2287d6d",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ROUND.md",
+      "source_sha256": "0f6022d319d31e03ef1659aa1d51d91a26bd79b56027efee108159410ea3f17f",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ROUND.md",
+      "reading_sha256": "367057fb4d2e1448330fa3cc3439b4a82774e58322668068eb433a6bee69b7a7",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/ROW.md",
+      "source_sha256": "dc02677f29d9ef0893b6b509b102a1945ac0d527a0a562803fae272b1a72810c",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/ROW.md",
+      "reading_sha256": "7b08084578ca1805e77deae33dba701c1a837eda2cf6cffc38559c84b33aa70e",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SATURATION.md",
+      "source_sha256": "67112acce7cf953deb5d9ab98d0670202e1069ad20e6d0318aa14489a6965df9",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SATURATION.md",
+      "reading_sha256": "c04c82850e1b77988f95c6193e4c28c7891c620043c73cebcdd7f461de7eb60c",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SCALES.md",
+      "source_sha256": "b681fd9341741cb96996f913d3ae3d294aa523440d7fbf1a147694b545610d38",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SCALES.md",
+      "reading_sha256": "1692ea5cdd9f353f7e2242d674a0ee996575c64c59f4ea1d0405ee424635375e",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SIDE.md",
+      "source_sha256": "a3990b700076829b9d87a72ee4e4e402b36e83b8f5d8f2628f06356b025528b5",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SIDE.md",
+      "reading_sha256": "30bdb7bff999dae90ddd7ee6e25bf3525b8277be10d208d3fcab37d052589a75",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SIGNS.md",
+      "source_sha256": "1c3d9abf16a561ca44f36b07a4ed8e1fdb1b6d30442405a6aff61bbb053432a8",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SIGNS.md",
+      "reading_sha256": "dfd52bc28dce2a7ec853c6bec68f9e0aaeb095eb371034d589b63e0f9215233b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SIX.md",
+      "source_sha256": "23d97fe97a55ca68541bb271d97120dcdc5d47f91c1b1360c535f21b6e728473",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SIX.md",
+      "reading_sha256": "fbca24e22d94a83530afdf39650474d5d968da5fc84d4b25b9b6758517ef5e9f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SPARSE.md",
+      "source_sha256": "34f0abe198ca4de160ec71c6f3e10dbba187b91168306e65ab09a06e6ebcbe30",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SPARSE.md",
+      "reading_sha256": "12ec2cff60725053d5b0be20ab65c6a5803952c68ee8082a8949e1d0e1c28f00",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/STATIC.md",
+      "source_sha256": "cd35fc7830d98d9a32a22dde59ca86b0bf80345ddf058b23c1d8edf184c64ed5",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/STATIC.md",
+      "reading_sha256": "b37247d4e1c8852011e2261387143d6cb055f14793db578c82f5a96520c74669",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/STOP.md",
+      "source_sha256": "3edc226960cb9ed26705083f636432c49d3ad1a93e356531b2baa25d3b657a02",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/STOP.md",
+      "reading_sha256": "ac3af7374ff6456ea4b09de728cfbba521ea28592f87dfb29774e84447f7231f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/STRIP.md",
+      "source_sha256": "98ea7b080643d38d89d392133489f679c897008416db558169786e5aa59ad627",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/STRIP.md",
+      "reading_sha256": "514e477f041758151ab9b437430b4984bd6b7512bc9a4bb17b8c03fab83f2c4e",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SUPPORTS.md",
+      "source_sha256": "ea99910a62101732a30bbbbeda827178c43bb2a9feecbdc70a2a675455d5a83e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SUPPORTS.md",
+      "reading_sha256": "c933f54148f90c32a85aca7958880b0e306f8271c94bec61702a0d6116786fa1",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SURFACE.md",
+      "source_sha256": "147810e7fdf0d6779cf0a46508e0e43e699e7eeba1059b0f39997ca515d78116",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SURFACE.md",
+      "reading_sha256": "76794b93a9541eaab4f0409cf79d294dc11ed5df9e3045b268a50a02064918d6",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SURPLUS.md",
+      "source_sha256": "d593f7a7e40cbddda177c583a65e7cff61f17d3ee21ce6d9049e9e77d4caba88",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SURPLUS.md",
+      "reading_sha256": "8549e7f0bd4fbd40bf6c6c9987f5ce4ed54273dfdc909ebf092f384a44067154",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SWEEP.md",
+      "source_sha256": "49a250de7465684eb82cd2bbfa47cd90dcba3fe7dc2b889e7982313656a56fb9",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SWEEP.md",
+      "reading_sha256": "f7617a3e7b680116d4f61302e2dc8f3a38c6ee8cb04acf2cb79b161cf064c964",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/SWITCH.md",
+      "source_sha256": "9cd0652b900dde7690e71409a166b19c31b7fef55b46a5d16fdc8b75b71b4b80",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/SWITCH.md",
+      "reading_sha256": "a472b4b0efbebd646eb74e059bf8b3b9f27c5b8884ecb7fde9b272263d6e9b68",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/TAIL.md",
+      "source_sha256": "93d02a7069e50baf6008b7193a7e444bf08d574c79f5437a6131b70750a3dbee",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/TAIL.md",
+      "reading_sha256": "6d2ccde278c14dd50d7f160ff123d52e1cdda6ffe738dff94034dd60922fb21b",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/THIN.md",
+      "source_sha256": "ffb43a09b3dcd9ea2cde6107c2deffc16649735b6a8357bc46462f4e4f33f30a",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/THIN.md",
+      "reading_sha256": "37e631b8f7fe239e60333c4e8bc4af74f11a1eae39769f977d6170d5a5cd870f",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/THRESHOLD.md",
+      "source_sha256": "9f4b5ff30466ca051a550f540cca659856114c8ed034e47cd5572d8a24cd2304",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/THRESHOLD.md",
+      "reading_sha256": "8567ec9a2c243ea81aaa9028f5ec78fb1253be592de2acc311ae327238635493",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/TIMEBLOCKS.md",
+      "source_sha256": "c82973417f06680505281461fb7b06131f25722a90fdc81c91e95e204cd35202",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/TIMEBLOCKS.md",
+      "reading_sha256": "effd36a3ccb4d0b4a1a18f0ea017c08229926d6c2bc343c13c7f163125672221",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/TRACKS.md",
+      "source_sha256": "bcfdd558743c4079b84ecfdb8b560956d2934d6cda7642b60d175ab0014f2346",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/TRACKS.md",
+      "reading_sha256": "976c7a26e29f57f5744ac8104eafcc6395025fd7ed9bb4d82b11440cf66e23e0",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/TRANSFER.md",
+      "source_sha256": "8d6811c4a3beeeab967fbbc1238cc139e8a14d5982a8a842afca4a49d5554fd9",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/TRANSFER.md",
+      "reading_sha256": "55e8c0ea6a644044e2a80cb970c00dee740dae66a76020d602ee9278f1e84d4a",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/TRIPLES.md",
+      "source_sha256": "3506ea9f2341219cb888633fd551d5a4a0a997389a3cf194ee8cb8f905ceb1b8",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/TRIPLES.md",
+      "reading_sha256": "c2bbc46f4f716b85ec0d5619327535bc4186dbcdbe48670510d09594533e13b8",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/VARIABLE.md",
+      "source_sha256": "3374d09a275cf38c7cf8f6e78c1616fea3fa6b7802418ef60b2a0871e5b18078",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/VARIABLE.md",
+      "reading_sha256": "c48f0636232e9884eef59c1513a253eb31ea68d13837fdde50bc90de78c166b2",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/VIRIAL.md",
+      "source_sha256": "df251506f189a00fb49b18e778409ce3cccacf4c32b455face61539d9487b500",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/VIRIAL.md",
+      "reading_sha256": "0c58be3db00b79d8330d722ae539c3dea4d27a5642a6c7282eb6540878681558",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/WEDGES.md",
+      "source_sha256": "eb9de638be8d397ad9d34631a63c5a5dd4d73e92af4fba525258d6a98acbe29e",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/WEDGES.md",
+      "reading_sha256": "9dd0b59fdfcb9e71af8ebba032a52e74b1484b2e44b06fe8ec59dda1e34cce53",
+      "math_pairs_normalized": 0
+    },
+    {
+      "source": "research/archives/boundary-2026-12-18/WINDOW.md",
+      "source_sha256": "1e0b3a6d134c80aed0fc0a5dfca4974d631eaec98182654da231da04d13cd43a",
+      "reading_path": "reading/research/archives/boundary-2026-12-18/WINDOW.md",
+      "reading_sha256": "c55c3abd033951f21d34ed78aee54bdb343f9709b858bc8de2cff57104a3a1a7",
       "math_pairs_normalized": 0
     },
     {
