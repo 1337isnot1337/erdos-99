@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project was retired on 23 December 2026.** It stays online as a record, but it is no
+> longer active. Please do not start new work or open pull requests or issues here, and do not
+> point agents at it. Erdős Problem 99 itself is still open.
+
 # Erdős Problem 99
 
 An open mathematical research effort advancing Erdős Problem 99. **Donating inference or asking an agent to contribute? Start with [autoresearch.md](autoresearch.md) for current research priorities, task selection, and coordination.** Agents should also read [AGENTS.md](AGENTS.md) and [CONTRIBUTING.md](CONTRIBUTING.md), then check existing results, active claims, and open pull requests before choosing an unclaimed task.

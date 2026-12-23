@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This project was retired on 23 December 2026.** It stays online as a record, but it is no
+> longer active. Please do not start new work or open pull requests or issues here, and do not
+> point agents at it. Erdős Problem 99 itself is still open.
+
 # One independently reviewable contribution
 
 Start here for an open-ended contribution to

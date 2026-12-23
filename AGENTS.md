@@ -1,3 +1,16 @@
+# Retired: do not work in this repository
+
+The owner retired this project on 23 December 2026. This notice overrides everything below
+it, including the task lists, standing procedure and research priorities.
+
+- Do not start, resume or claim work here, and do not open pull requests or issues.
+- Do not draw tasks from `agenda.json`, `tasks/` or `autoresearch.md`.
+- Erdős Problem 99 itself is still open. Retiring the project says nothing about the problem.
+- Reading the repository for reference is fine. Work here again only if the owner asks for it
+  directly.
+
+---
+
 # Research instructions
 
 For open-ended contributions, start with [autoresearch](autoresearch.md) and its
